@@ -1,8 +1,8 @@
+import Home from "./pages/Home";
+
 function App() {
   return (
-    <>
-      <h1>Andenza</h1>
-    </>
+    <Home />
   );
 }
 
