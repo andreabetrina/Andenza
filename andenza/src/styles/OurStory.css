@@ -1,0 +1,49 @@
+.our-story{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px 100px;
+    gap: 60px;
+
+    background: #f8f8f8;
+}
+
+.story-content{
+    flex: 1;
+}
+
+.story-tag{
+    color: #B68D40;
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.story-content h2{
+    margin: 20px 0;
+    font-size: 42px;
+    line-height: 1.2;
+    color: #111;
+}
+
+.story-content p{
+    margin-bottom: 18px;
+    color: #555;
+    line-height: 30px;
+    font-size: 17px;
+}
+
+.story-image{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.story-image img{
+    width: 100%;
+    max-width: 500px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    object-fit: cover;
+}

@@ -1,0 +1,94 @@
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:70px 80px;
+
+    background:#faf7f3;
+}
+.hero-title{
+    font-family:'Cormorant Garamond', serif;
+    font-size:94px;
+    font-weight:500;
+    letter-spacing:1px;
+    color:#111;
+}
+.hero-title span{
+    color:#B47B4A;
+    font-style:italic;
+}
+
+.hero-left{
+    width:50%;
+}
+
+.tag{
+    color:#b9895b;
+    letter-spacing:4px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.hero-left h1{
+    font-size:72px;
+    margin-top:20px;
+    line-height:1.1;
+}
+
+.hero-left h1 span{
+    color:#b9895b;
+    font-style:italic;
+}
+
+.hero-left p{
+    margin-top:25px;
+    width:80%;
+    color:#666;
+    font-size:18px;
+    line-height:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    margin-top:35px;
+}
+
+.primary-btn{
+    background:black;
+    color:white;
+    padding:15px 35px;
+    border:none;
+    cursor:pointer;
+}
+
+.secondary-btn{
+    font-family:'Montserrat',sans-serif;
+    background:white;
+    padding:15px 35px;
+    border:1px solid #ccc;
+    cursor:pointer;
+    font-weight:600;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+.hero-right img{
+    width:520px;
+    border-radius:15px;
+}
+.hero-subtitle{
+    font-family:'Montserrat',sans-serif;
+    letter-spacing:5px;
+    font-size:18px;
+    color:#A77246;
+    font-weight:200;
+}
+.hero-description{
+    font-family:'Montserrat',sans-serif;
+    font-size:24px;
+    line-height:1.7;
+    color:#666;
+    font-weight:400;
+}

@@ -1,0 +1,22 @@
+.brand-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.brand-name {
+    display: inline-block;
+
+    font-size: 120px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+
+    background: url("../assets/hero.png") center/cover no-repeat;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}

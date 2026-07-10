@@ -1,0 +1,11 @@
+.feature h4{
+    font-family:'Montserrat',sans-serif;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+.feature p{
+    font-family:'Montserrat',sans-serif;
+    font-size:16px;
+    color:#777;
+}
