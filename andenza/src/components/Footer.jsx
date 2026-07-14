@@ -1,4 +1,5 @@
 import "../styles/Footer.css";
+import { Link } from "react-router-dom";
 import {
   FaInstagram,
   FaFacebookF,
@@ -25,11 +26,11 @@ function Footer() {
         {/* Shop */}
         <div className="footer-section">
           <h3>SHOP</h3>
-          <a href="#">Men</a>
-          <a href="#">Women</a>
-          <a href="#">Kids</a>
-          <a href="#">Beauty</a>
-          <a href="#">Home</a>
+          <Link to="/men">Men</Link>
+          <Link to="/women">Women</Link>
+          <Link to="/kids">Kids</Link>
+          <Link to="/beauty">Beauty</Link>
+          <Link to="/">Home</Link>
         </div>
 
         {/* Support */}

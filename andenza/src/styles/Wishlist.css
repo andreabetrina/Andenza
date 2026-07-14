@@ -1,0 +1,106 @@
+.wishlist-page {
+  flex: 1;
+  padding: 40px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.wishlist-header {
+  margin-bottom: 40px;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+.wishlist-header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.wishlist-header p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  color: #666;
+}
+
+.empty-wishlist {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.empty-wishlist-icon {
+  font-size: 80px;
+  color: #dddddd;
+  margin-bottom: 20px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.empty-wishlist h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.empty-wishlist p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 400px;
+}
+
+.shop-btn {
+  display: inline-block;
+  background: black;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: background-color 0.2s ease;
+  width: 250px;
+}
+
+.shop-btn:hover {
+  background: #333;
+}
+
+.shop-btn.secondary {
+  background: white;
+  color: black;
+  border: 1px solid #ccc;
+}
+
+.shop-btn.secondary:hover {
+  background: #f5f5f5;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .wishlist-page {
+    padding: 20px;
+  }
+}

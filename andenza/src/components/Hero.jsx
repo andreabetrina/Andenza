@@ -1,6 +1,5 @@
 import "../styles/Hero.css";
 import heroImage from "../assets/hero.png";
-import { FaAward, FaTruck, FaShieldAlt } from "react-icons/fa";
 
 function Hero() {
   return (

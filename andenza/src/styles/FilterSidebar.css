@@ -1,0 +1,49 @@
+.filter-sidebar {
+  width: 250px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  height: fit-content;
+  border: 1px solid #f0f0f0;
+}
+
+.filter-sidebar h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #1a1a1a;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+.filter-sidebar label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #4a4a4a;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.filter-sidebar label:hover {
+  color: #000000;
+}
+
+.filter-sidebar input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #000000;
+  cursor: pointer;
+}
+
+.sidebar-divider {
+  border: 0;
+  height: 1px;
+  background: #f0f0f0;
+  margin: 24px 0;
+}
